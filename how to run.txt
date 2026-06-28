@@ -1,0 +1,7 @@
+1. Python INSTALLED
+2. UV is installed
+3. Go to working folder and run 
+4. uv venv
+5. uv pip install langflow
+6. uv run langflow run
+7. http://127.0.0.1:7860
